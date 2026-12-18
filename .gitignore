@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# Test output (ExtentReports, screenshots, logs)
+test-output/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local secrets — real credentials must never be committed
+config-local.properties
+*.env
